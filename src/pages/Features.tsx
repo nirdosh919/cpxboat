@@ -109,7 +109,7 @@ export default function Features() {
                 <span className="fp-preview-status"><span /> WhatsApp</span>
               </div>
               <img
-                src="/dashboard-reference.png"
+                src={sitePath("/dashboard-reference.png")}
                 alt="CPXBoat messaging dashboard with campaign activity and analytics"
               />
               <div className="fp-preview-caption"><ShieldCheck size={15} /> An example view of the CPXBoat workspace</div>

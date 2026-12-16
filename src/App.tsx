@@ -323,7 +323,7 @@ function App() {
             <figure className="campaign-preview">
               <img
                 className="campaign-screenshot"
-                src="/cpxboat-campaigns.png"
+                src={sitePath("/cpxboat-campaigns.png")}
                 alt="CPXBoat WhatsApp Campaigns dashboard showing campaign names, message templates, recipients, spend and delivery status"
                 loading="lazy"
               />
@@ -337,7 +337,7 @@ function App() {
             <figure className="conversation-preview">
               <img
                 className="inbox-screenshot"
-                src="/cpxboat-inbox.png"
+                src={sitePath("/cpxboat-inbox.png")}
                 alt="CPXBoat WhatsApp inbox with customer conversations, lead labels, agent assignment, chatbot controls and message templates"
                 loading="lazy"
               />
