@@ -264,7 +264,7 @@ function App() {
                   <span>CPXBoat workspace</span>
                   <span className="dashboard-avatar">C</span>
                 </div>
-                <img src="/dashboard-reference.png" alt="CPXBoat messaging and analytics dashboard" />
+                <img src={sitePath("/dashboard-reference.png")} alt="CPXBoat messaging and analytics dashboard" />
               </div>
               <div className="floating-note">
                 <span className="note-icon"><MessageCircle size={17} /></span>
